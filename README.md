@@ -1,4 +1,4 @@
-# Product film
+# Launch vid
 
 A Claude Code skill that makes short, polished product films from your product's real screens: launch films, feature announcements, teasers and silent website loops.
 
@@ -24,18 +24,18 @@ Previews and checks don't need the Mac-only tools, but they have only been teste
 ## Install
 
 ```bash
-git clone https://github.com/jcarruthers/product-film.git ~/.claude/skills/product-film
+git clone https://github.com/jcarruthers/launch-vid.git ~/.claude/skills/launch-vid
 ```
 
 If the tools can't find `playwright-core`, set `PLAYWRIGHT_CORE` to the full path of your copy.
 
 ## Make a film
 
-1. Ask Claude: "Set up our product-film brand pack from our website." Check the colours, logo and font.
+1. Ask Claude: "Set up our launch-vid brand pack from our website." Check the colours, logo and font.
 2. Ask for a film: "Make a 20-second film about our new export feature."
 3. Agree the story, look at the stills, then let it render.
 
-Your brand pack is a folder named `product-film-brand` in your own project. It holds your name, web address, logo, colours, font and words to avoid. [brand.template.js](assets/brand.template.js) shows every setting.
+Your brand pack is a folder named `launch-vid-brand` in your own project. It holds your name, web address, logo, colours, font and words to avoid. [brand.template.js](assets/brand.template.js) shows every setting.
 
 ## Good to know
 

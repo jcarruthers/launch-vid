@@ -1,9 +1,9 @@
 ---
-name: product-film
+name: launch-vid
 description: Make short, polished product films (about 10 to 45 seconds) from a real product's own screens, with animated text, camera moves, motion blur and a soundtrack made in code. Use this whenever someone wants a launch video, feature announcement, product demo clip, teaser, changelog video, website hero loop, or a LinkedIn, YouTube or social video for software, even if they only say "show off this new feature" or "make something like our launch film". The style is fixed and the story is free. Not for editing camera footage, voice-over videos or videos of people.
 ---
 
-# Product film
+# Launch vid
 
 Make a film that looks designed, from the product's real screens. The look, motion, music and checks are ready-made. **The story is not.** Choose it fresh for each film, because a feature announcement built on a launch film's story feels like a rerun.
 
@@ -13,7 +13,7 @@ Everything is drawn in a web page that can show any moment on request, so films 
 
 - Node, and a copy of `playwright-core` already on the computer. If the tools can't find it, set `PLAYWRIGHT_CORE` to its path. Ask before installing anything.
 - A Mac with Swift's command line tools and Python with numpy and scipy, for the finished video. `check` and `stills` work elsewhere.
-- A **brand pack**: a folder named `product-film-brand` holding `brand.js` (name, colours, logo, font, words to avoid). Look for one in the project first. If there is none, copy `assets/brand.template.js` and fill it from the product's own site or code. Keep it in the company's project, never in this skill, because the skill may be shared.
+- A **brand pack**: a folder named `launch-vid-brand` holding `brand.js` (name, colours, logo, font, words to avoid). Look for one in the project first. If there is none, copy `assets/brand.template.js` and fill it from the product's own site or code. Keep it in the company's project, never in this skill, because the skill may be shared.
 
 ## Steps
 

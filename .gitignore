@@ -5,8 +5,9 @@ stills-*.png
 finished-*.png
 *.mp4
 *.wav
+*-cover-*.jpg
 __pycache__/
 node_modules/
 .DS_Store
 # brand packs are private: keep them in your own project
-product-film-brand/
+launch-vid-brand/
