@@ -1,0 +1,12 @@
+# made by the tools
+_work/
+_stage.html
+stills-*.png
+finished-*.png
+*.mp4
+*.wav
+__pycache__/
+node_modules/
+.DS_Store
+# brand packs are private: keep them in your own project
+product-film-brand/
