@@ -11,6 +11,7 @@ The style, animations and music are ready-made. The story is new each time.
 - A 16:9 film (1920×1080) and a 4:5 film (1080×1350), with a cover picture for each
 - Animated text, camera moves, a pointer and motion blur
 - A soundtrack made in code, with no samples
+- A tall film that keeps its content clear of the sides, which LinkedIn's phone app cuts off
 - Checks for text that is cut off, too quick to read or on your list of words to avoid
 
 ## What you need

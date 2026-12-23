@@ -41,6 +41,7 @@ These came from many rounds of real feedback. The reasons matter more than the r
 - **Cut on the half second.** The music runs at 120 beats a minute, so scenes that start on a half second land on the beat.
 - **Be honest.** Use real screens and only claims the product keeps. Don't use other companies' logos without permission. If you correct something in a picture, tell the person, since the product may need the same fix.
 - **Hide real people's data.** Film sample data, not a live customer account.
+- **Keep clear of the edges in tall.** LinkedIn's phone app fills a taller card and cuts about 120 of 1080 pixels off each side (measured on an iPhone, December 2026). LinkedIn's help says to keep edges clear but gives no sizes. The tall shape is therefore drawn at 77%, and the background still fills the frame. The shaded strips on the tall picture sheets show what may be lost; they are not in the film.
 - **Hold the logo.** Give the end scene three seconds.
 
 ## When someone gives feedback
