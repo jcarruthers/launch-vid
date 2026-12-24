@@ -21,7 +21,7 @@ Every scene has `type` and `for` (seconds). Any setting can be `{ wide: …, tal
 
 ## The phone safe area
 
-The tall shape keeps its content in the middle, because phone apps can cut off the sides. `safe` in `film.js`, beside `scenes`, sets how large the content is drawn: `0.77` by default, or `1` to fill the frame for a place that never crops. Position things as if the whole frame were yours; the tools do the shrinking. Crops and camera boxes need no change.
+The tall shape keeps its content in the middle, because phone apps can cut off the sides. `safe` in `film.js`, beside `scenes`, sets how large the content is drawn: `0.8` by default, or `1` to fill the frame for a place that never crops. Position things as if the whole frame were yours; the tools do the shrinking. Crops and camera boxes need no change.
 
 Pictures wider than the crop run on past the safe area. That is fine, as long as nothing the viewer needs is out there. `check` tests headings, words, chips and logos, not text inside screenshots, so look at the shaded strips.
 

@@ -22,7 +22,7 @@ document.head.insertAdjacentHTML('beforeend',`<style>${B.font?.file?`@font-face{
 const root=el(document.body,'<div id=s></div>');
 /* phone safe area: some apps cut the sides off a tall video. Scenes are laid out as if they had the whole frame, then drawn smaller, so the ground fills the frame and the content survives the crop.
    BOT is the bottom of the frame, and OUT how far beyond each side it reaches, in the smaller drawing's own pixels */
-const K=tall?cl(F.safe??.77,.5,1):1,BOT=H/2+H/2/K,OUT=(W/K-W)/2;
+const K=tall?cl(F.safe??.8,.5,1):1,BOT=H/2+H/2/K,OUT=(W/K-W)/2;
 
 /* soft ground, painted in decimals with fine grain so the light has no visible steps */
 {const c=el(root,`<canvas class=a width=${W} height=${H}></canvas>`).getContext('2d'),d=c.createImageData(W,H),a=d.data,hex=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)),G=hex(C.ground),R=g(.46,.95)*W;
